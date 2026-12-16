@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+plots/
+data/inputs/
+data/environment.json
+data/runs.csv
+data/pilot_benchmark.csv
+data/validation.json
